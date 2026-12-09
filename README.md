@@ -10,10 +10,6 @@
 
 # 
 
-# \---
-
-# 
-
 # \## Tecnologías
 
 # !\[HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
@@ -25,6 +21,8 @@
 # !\[TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
 
 # !\[Tailwind CSS](https://img.shields.io/badge/Tailwind\_CSS-06B6D4?style=flat\&logo=tailwindcss\&logoColor=white)
+
+# 
 
 # !\[PHP](https://img.shields.io/badge/PHP-777BB4?style=flat\&logo=php\&logoColor=white)
 
@@ -42,21 +40,7 @@
 
 # !\[MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)
 
-# 
-
-# \*\*Herramientas\*\*
-
-# 
-
-# !\[Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat\&logo=postman\&logoColor=white)
-
-# !\[Vite](https://img.shields.io/badge/Vite-646CFF?style=flat\&logo=vite\&logoColor=white)
-
-# !\[Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-
-# 
-
-# \---
+# !\[SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat\&logo=sqlite\&logoColor=white)
 
 # 
 
