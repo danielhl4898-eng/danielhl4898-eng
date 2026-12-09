@@ -2,7 +2,7 @@
 
 # 
 
-# \### Desarrollador de aplicaciones web
+# \ Desarrollador de aplicaciones web
 
 # 
 
@@ -10,7 +10,7 @@
 
 # 
 
-# \## Tecnologías
+# \ Tecnologías
 
 # !\[HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
 
