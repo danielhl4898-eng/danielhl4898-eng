@@ -15,4 +15,4 @@
  Soy estudiante de 2.º de Desarrollo de Aplicaciones Web (DAW).
 
 Me interesa especialmente el desarrollo backend, la creación de APIs REST, la gestión de bases de datos y la conexión entre frontend y backend.
-También estoy aprendiendo (o por lo menos intentando) C++, creando *mods* para un videojuego llamado Geometry Dash, ¡[click aquí si te interesa]()!
+También estoy aprendiendo (o por lo menos intentando) C++, creando *mods* para un videojuego llamado Geometry Dash, ¡[click aquí si te interesa](https://github.com/krumiGD-dev)!
